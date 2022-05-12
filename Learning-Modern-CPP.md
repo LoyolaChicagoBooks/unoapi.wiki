@@ -14,6 +14,8 @@
 
 # References
 
+- [API reference site](https://www.cplusplus.com/reference/)
+- [Alternate language and API reference site](https://en.cppreference.com/w/)
 - [ISO C++ Core Guidelines](http://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines)
 - [Modern C++ Cheatsheet](https://github.com/AnthonyCalandra/modern-cpp-features) 
 - [Various modern C++ references](https://learning.oreilly.com/playlists/063d3bbd-edf1-4e9b-ae4f-a6fafbf67971/) (log into your institutional O'Reilly account to see the full list)
