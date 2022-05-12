@@ -8,6 +8,8 @@
 # Tools
 
 - [JetBrains CLion](https://www.jetbrains.com/clion/) (free student licenses available [here](https://www.jetbrains.com/community/education/#students))
+  - https://www.jetbrains.com/help/clion/quick-tutorial-on-configuring-clion-on-windows.html
+  - https://www.jetbrains.com/help/clion/quick-tutorial-on-configuring-clion-on-macos.html
 - [CMake](https://cliutils.gitlab.io/modern-cmake/) (usually easiest to start with a working project)
 
 # References
