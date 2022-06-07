@@ -1,5 +1,6 @@
 # Getting started
 
+- [Concise intro to the C++ ecosystem](https://db.in.tum.de/teaching/ss20/c++praktikum/slides/lecture-01.2.pdf)
 - [C++ for Java Programmers](https://cis.gvsu.edu/~moorejar/public/CIS263/JavaToC++11.pdf) (recommended starting point)
 - [C++ Crash Course](www.oreilly.com/library/view/c-crash-course/9781098122553)
 - [Modern C++ Tutorial](https://changkun.de/modern-cpp/en-us/00-preface/)
@@ -20,3 +21,4 @@
 - [Modern C++ Cheatsheet](https://github.com/AnthonyCalandra/modern-cpp-features) 
 - [Various modern C++ references](https://learning.oreilly.com/playlists/063d3bbd-edf1-4e9b-ae4f-a6fafbf67971/) (log into your institutional O'Reilly account to see the full list)
 - [Modernes C++](https://www.modernescpp.com/)
+- [Effective modern CMake](https://gist.github.com/mbinna/c61dbb39bca0e4fb7d1f73b0d66a4fd1)
