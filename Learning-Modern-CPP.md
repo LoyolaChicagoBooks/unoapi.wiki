@@ -1,7 +1,7 @@
 # Getting started
 
-- [Concise intro to the C++ ecosystem](https://db.in.tum.de/teaching/ss20/c++praktikum/slides/lecture-01.2.pdf)
-- [C++ for Java Programmers](https://cis.gvsu.edu/~moorejar/public/CIS263/JavaToC++11.pdf) (recommended starting point)
+- [Concise intro to the C++ ecosystem](https://db.in.tum.de/teaching/ss20/c++praktikum/slides/lecture-01.2.pdf) (recommended starting point for using the tools)
+- [C++ for Java Programmers](https://cis.gvsu.edu/~moorejar/public/CIS263/JavaToC++11.pdf) (recommended starting point for learning the language)
 - [C++ Crash Course](www.oreilly.com/library/view/c-crash-course/9781098122553)
 - [Modern C++ Tutorial](https://changkun.de/modern-cpp/en-us/00-preface/)
 - [C++ for Java Programmers (YouTube playlist)](https://www.youtube.com/playlist?list=PLrB7VCHji9zhoXMnbNUBqvD-NIi7XK2xD)
